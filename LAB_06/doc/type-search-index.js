@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI_304.Zazulyak.Lab6","l":"Book"},{"p":"KI_304.Zazulyak.Lab6","l":"Cabinet"},{"p":"KI_304.Zazulyak.Lab6","l":"CabinetApp"},{"p":"KI_304.Zazulyak.Lab6","l":"Clothes"}];updateSearchResults();

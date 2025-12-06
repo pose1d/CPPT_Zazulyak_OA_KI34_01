@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI_304.Zazulyak.Lab4","l":"CalcApp"},{"p":"KI_304.Zazulyak.Lab4","l":"ExpressionCalculator"}];updateSearchResults();

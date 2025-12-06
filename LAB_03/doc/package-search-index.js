@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"_304.Zazulyak.Lab3"},{"l":"All Packages","u":"allpackages-index.html","k":"18"}];updateSearchResults();
